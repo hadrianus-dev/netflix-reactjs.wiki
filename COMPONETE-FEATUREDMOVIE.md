@@ -1,0 +1,2 @@
+COMPONETE FEATUREDMOVIE - Componente principal da app, contendo nele a chamarís do site.
+![Visualise-o-componente-featuresMovie](https://github.com/hadrianus-dev/netflix-reactjs/blob/master/src/featured.png)
